@@ -17,4 +17,10 @@ public class DemoController
         logger.info("Api called");
         return "Hii shivansh";
     }
+
+    @GetMapping("/show")
+    public void Show()
+    {
+        System.out.println("This is Demo priject");
+    }
 }
